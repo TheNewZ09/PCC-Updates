@@ -1,23 +1,24 @@
-# Personal Control Center
+# Personal Control Center 2.0.0
 
-Windows x64 güncelleme kanalı · [Tüm sürümler](https://github.com/TheNewZ09/PCC-Updates/releases)
+Windows x64 · [PCC 2.0.0 sürüm notları](https://github.com/TheNewZ09/PCC-Updates/releases/tag/v2.0.0) · [2.0.0.zip dosyasını indir](https://github.com/TheNewZ09/PCC-Updates/releases/download/v2.0.0/2.0.0.zip)
 
-## Güncellemeleri aç
+## Mevcut sunucuyu güncelle
 
-PCC 0.71.0 ve sonraki sürümlerde **Ayarlar → Güncelleme Merkezi** bölümünden denetle. Bu kanal varsayılan olarak tanımlıdır.
+Verilerini yedekle. PCC’de **Ayarlar → Güncelleme Merkezi** bölümünü aç. Güncellemeleri denetle ve 2.0.0 sürümünü seç. Sunucu sahibi kurulum için onay verir. Çevrimdışı bilgisayarlar bir sonraki bağlantıda güncellemeyi denetleyebilir.
 
-PCC 0.70.0 kullanıyorsan önce kişisel verilerini yedekle. Windows sistem tepsisinde PCC’ye sağ tıkla ve **Yayın kanalı seç · HTTPS…** seçeneğini aç. Şu adresi yapıştır.
-
-```text
-https://raw.githubusercontent.com/TheNewZ09/PCC-Updates/main/channel.json
-```
-
-Açık anahtarın SHA-256 parmak izini yayıncıdan ayrı olarak aldığın değerle karşılaştır. Eşleşiyorsa kanalı onayla ve güncelleme bildirimindeki **Güncelle** düğmesini kullan. Bir sonraki sürümü yükleyebilmek için önce [0.71.0](https://github.com/TheNewZ09/PCC-Updates/releases/tag/v0.71.0) sürümüne geç.
+Varsayılan kanal adresi [channel.json](https://raw.githubusercontent.com/TheNewZ09/PCC-Updates/main/channel.json) dosyasıdır. Özel bir kanal seçtiysen varsayılan kanala dön. Eski istemcide **Yayın kanalı seç · HTTPS…** komutunu kullanıyorsan onaydan önce yayıncı anahtarının parmak izini ayrı bir kaynaktan doğrula.
 
 ## Yeni kurulum
 
-[Sürümler](https://github.com/TheNewZ09/PCC-Updates/releases) sayfasındaki sürüm numaralı ZIP dosyasını indir. Tüm dosyaları boş, yazılabilir bir klasöre çıkar. Güncel WebView2 ile `PersonalControlCenter.exe` dosyasını başlat. Eski uygulamayı önce tepsiden tamamen kapat.
+1. Windows x64 bilgisayarında Microsoft Edge WebView2 Runtime bulunduğunu kontrol et.
+2. İndirdiğin arşivin SHA-256 değerini karşılaştır. PowerShell’de indirme klasöründe `Get-FileHash .\2.0.0.zip -Algorithm SHA256` komutunu kullanabilirsin.
+3. PCC açıksa sistem tepsisinden tamamen kapat. Arşivin tamamını boş ve yazılabilir bir klasöre çıkar.
+4. **PersonalControlCenter.exe** dosyasını çalıştır. İlk kurulumda kurtarma bilgilerini güvenli bir yerde sakla.
 
-Uygulama her güncellemede yayın imzasını ve paket özetini denetler. Windows çalıştırılabilir dosyaları Authenticode imzası taşımıyor. Kaynağı doğrulayamıyorsan kurulumu durdur.
+**2.0.0.zip SHA-256**
 
-Bu depo, güncelleme kanalı bilgilerini ve dağıtım dosyalarını içerir. İlk geçiş için 0.71.0 paketi burada da saklanır.
+```text
+3e56edd7fdf548b828aed1094a454df49b2bed4975d7bfcaa49615eb31cce8ef
+```
+
+PCC’nin güncelleme aracı paket imzasını ve özetini denetler. Windows çalıştırılabilir dosyaları Authenticode imzası taşımaz. Bu depo yalnızca dağıtım dosyalarını ve kanal bilgilerini içerir.
